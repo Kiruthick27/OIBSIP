@@ -2,7 +2,7 @@ package com.oasis.atm;
 
 import java.time.LocalDateTime;
 
-public class Transection {
+public class Transaction {
 	private static int count = 0;
 	
 	private String transectionId;
@@ -34,7 +34,7 @@ public class Transection {
 	public void setTransectionDate(LocalDateTime transectionDate) {
 		this.transectionDate = transectionDate;
 	}
-	public Transection(String transactionType, double amount,
+	public Transaction(String transactionType, double amount,
 	        LocalDateTime transactionDate) {
 
 	    this.transectionId = "T" + String.format("%03d", ++count);
