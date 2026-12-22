@@ -47,7 +47,7 @@ public class ATM {
 			
 			System.out.println("Amount Deposited Successfully");
 		}else {
-			System.out.println("Invalid Amount");
+			System.out.println("Insufficient Funds");
 		}
 	}
 	
@@ -59,7 +59,7 @@ public class ATM {
 			
 			currecntacc.addTransection(transection);
 		}else {
-			System.out.println("Invalid Amount");
+			System.out.println("Insufficient Funds");
 		}
 		
 	}
